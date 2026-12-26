@@ -128,6 +128,7 @@ LinkedIn: https://linkedin.com/in/ansar-basha-gajula/
 ![Operation History](screenshots/history.png)
 
 
+
 ---
 
 ## 🏗️ Project Architecture
@@ -137,9 +138,7 @@ flowchart TD
     A[User] --> B[React Frontend]
     B --> C[Monaco Code Editor]
     B --> D[Axios API Requests]
-
-    D --> E[Node.js + Express Backend]
-
+    D --> E[Node.js Express Backend]
     E --> F[Authentication Middleware]
     F --> G[Controllers]
 
@@ -155,6 +154,5 @@ flowchart TD
 
     G --> M[History Service]
     M --> N[(MongoDB Atlas)]
-
-    E --> O[Google OAuth]
+    B --> O[Google OAuth Login]
 ```
