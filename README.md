@@ -126,3 +126,35 @@ LinkedIn: https://linkedin.com/in/ansar-basha-gajula/
 
 ### 4. Operation History
 ![Operation History](screenshots/history.png)
+
+
+---
+
+## 🏗️ Project Architecture
+
+```mermaid
+flowchart TD
+    A[User] --> B[React Frontend]
+    B --> C[Monaco Code Editor]
+    B --> D[Axios API Requests]
+
+    D --> E[Node.js + Express Backend]
+
+    E --> F[Authentication Middleware]
+    F --> G[Controllers]
+
+    G --> H[Translation Service]
+    G --> I[Analysis Service]
+    G --> J[Optimization Service]
+    G --> K[Explanation Service]
+
+    H --> L[Google Gemini API]
+    I --> L
+    J --> L
+    K --> L
+
+    G --> M[History Service]
+    M --> N[(MongoDB Atlas)]
+
+    E --> O[Google OAuth]
+```
