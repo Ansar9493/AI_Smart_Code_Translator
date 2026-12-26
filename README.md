@@ -109,3 +109,20 @@ Open the local URL displayed by Vite in your browser.
 GitHub: https://github.com/Ansar9493
 
 LinkedIn: https://linkedin.com/in/ansar-basha-gajula/
+
+
+---
+
+## 📸 Application Screenshots
+
+### 1. Home Page
+![Home Page](screenshots/home.png)
+
+### 2. Code Translation
+![Code Translation](screenshots/translation.png)
+
+### 3. Code Analysis
+![Code Analysis](screenshots/analysis.png)
+
+### 4. Operation History
+![Operation History](screenshots/history.png)
